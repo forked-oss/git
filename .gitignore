@@ -259,3 +259,6 @@ Release/
 /contrib/buildsystems/out
 /contrib/libgit-rs/target
 /contrib/libgit-sys/target
+
+# Weekly security audit artifacts
+.audit/
